@@ -18,6 +18,6 @@ public class BestTimeToBuyAndSellStock
                 mx = profit;
             }
         }        
-        return mx;   
+        return mx;
     }
 }
