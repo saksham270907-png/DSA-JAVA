@@ -1,4 +1,3 @@
-package Arrays.LeetCode;
 
 public class BestTimeToBuyAndSellStock
 {
