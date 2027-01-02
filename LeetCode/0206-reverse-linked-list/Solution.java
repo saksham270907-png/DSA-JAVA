@@ -13,12 +13,12 @@ class Solution {
     {
         ListNode prev=null;
         ListNode curr=head;
-        while (curr!=null)
+        while(curr!=null)
         {
-            ListNode nextTemp=curr.next;
+            ListNode forward=curr.next;
             curr.next=prev;
             prev=curr;
-            curr=nextTemp;
+            curr=forward;
         }
         return prev;
     }
